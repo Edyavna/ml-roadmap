@@ -15,7 +15,11 @@ Batch и online inference, HTTP, JSON, валидация полей, коды �
 
 ## Практическая работа
 
+Опиши запрос и ответ типизированными моделями Pydantic, путь к весам задай через pydantic-settings. Собирай образ по uv.lock. В GitHub Actions на push запускай ruff и pytest с проверкой HTTP-контракта без сети.
+
 Сделай endpoint прогноза и проверку готовности. Упакуй приложение, пропусти одни входы через batch и HTTP, проверь неверный тип поля и отсутствие артефакта при старте.
+
+Подними FastAPI через Uvicorn. Проверь тайм-ауты через asyncio и httpx. Запиши результат через SQLAlchemy в PostgreSQL, миграцию оформи в Alembic. Для повторных запросов проверь Redis и лимит частоты. Собери Docker-образ в несколько этапов. [Проверки 18](../Планирование/Инженерные%20проверки.md#18)
 
 ## Как проверить себя
 
@@ -26,7 +30,7 @@ Batch и online inference, HTTP, JSON, валидация полей, коды �
 
 ## Материалы
 
-[FastAPI, первые шаги](https://fastapi.tiangolo.com/tutorial/first-steps/) · [Docker, начало работы](https://docs.docker.com/get-started/)
+[FastAPI, первые шаги](https://fastapi.tiangolo.com/tutorial/first-steps/) · [Docker, начало работы](https://docs.docker.com/get-started/) · [Настройки Pydantic](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)
 
 ## Мой результат
 

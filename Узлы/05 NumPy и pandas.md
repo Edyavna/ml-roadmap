@@ -15,7 +15,11 @@
 
 ## Практическая работа
 
+Сохрани таблицу в Parquet. Через DuckDB выбери только дату и цель за месяц, агрегируй до загрузки в pandas. Сверь суммы и измерь пик памяти на нескольких частях файла.
+
 Возьми часовые прокаты UCI. Построй профиль столбцов, проверь ключ «дата + час», найди пропущенные часы и сравни будни с выходными. Построй один график, подпиши оси и единицы.
+
+Перенеси проверки типов, пропусков и диапазонов в схему Pandera. Сохрани маленький испорченный пример для тестов проекта. [Проверки 05](../Планирование/Инженерные%20проверки.md#05)
 
 ## Как проверить себя
 
@@ -26,7 +30,7 @@
 
 ## Материалы
 
-[NumPy, основы массивов](https://numpy.org/doc/stable/user/absolute_beginners.html) · [pandas, вводные задачи](https://pandas.pydata.org/docs/getting_started/intro_tutorials/) · [UCI Bike Sharing, данные и словарь полей](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
+[NumPy, основы массивов](https://numpy.org/doc/stable/user/absolute_beginners.html) · [pandas, вводные задачи](https://pandas.pydata.org/docs/getting_started/intro_tutorials/) · [UCI Bike Sharing, данные и словарь полей](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) · [DuckDB и Parquet](https://duckdb.org/docs/stable/data/parquet/overview)
 
 ## Мой результат
 
